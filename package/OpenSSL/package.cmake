@@ -1,0 +1,4 @@
+pacmake_register_package(
+	4.1.1 FINAL
+	SOURCES URL "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz" URL_HASH "SHA256=cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62"
+)
